@@ -1,0 +1,19 @@
+[project]
+name = "scratch"
+version = "0.1.0"
+description = "UC4 builder-loop test bed: a hosted agent changes this repo only through GitHub's MCP tools."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scratch"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
