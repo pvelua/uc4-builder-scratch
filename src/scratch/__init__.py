@@ -3,6 +3,6 @@
 
 def condition(rain_mm: float) -> str:
     """Return the trail condition for the last 24 hours of rain."""
-    if rain_mm >= 10:
+    if rain_mm >= 15:
         return "muddy"
     return "dry"
